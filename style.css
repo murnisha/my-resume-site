@@ -832,3 +832,151 @@ footer a {
     }
 }
 
+/* HOBBIES PAGE */
+
+.hobby-hero {
+    min-height: 420px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: #f8f5f0;
+}
+
+.hobby-hero > div:first-child {
+    max-width: 550px;
+}
+
+.hobby-hero .small-title,
+.hobby-content .small-title {
+    color: #762b43;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hobby-hero h1 {
+    font-size: clamp(42px, 6vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hobby-hero h1 span {
+    color: #762b43;
+}
+
+.hobby-hero .hero-text {
+    color: #777;
+    line-height: 1.8;
+    max-width: 480px;
+}
+
+.hobby-art {
+    width: 320px;
+    height: 320px;
+    flex-shrink: 0;
+    background: #762b43;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.art-number {
+    font-size: 100px;
+    font-weight: 800;
+    opacity: 0.2;
+}
+
+.art-caption {
+    position: absolute;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+.art-star {
+    position: absolute;
+    bottom: 20px;
+    right: 25px;
+    font-size: 35px;
+}
+
+.hobby-content {
+    padding: 80px 8%;
+    background: #fff;
+}
+
+.hobby-content h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.hobby-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.hobby-card {
+    background: #f8f5f0;
+    padding: 30px;
+    min-height: 280px;
+    border-bottom: 4px solid #762b43;
+    transition: 0.3s ease;
+}
+
+.hobby-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+}
+
+.hobby-visual {
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 55px;
+    color: #762b43;
+    background: #eee5e1;
+    margin-bottom: 25px;
+}
+
+.hobby-card span {
+    color: #762b43;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hobby-card h3 {
+    margin: 15px 0;
+    font-size: 23px;
+}
+
+.hobby-card p {
+    color: #777;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .hobby-hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hobby-art {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .hobby-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
